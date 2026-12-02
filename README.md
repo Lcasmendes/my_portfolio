@@ -1,7 +1,8 @@
 # Lucas Mendes — Portfólio
 
 Portfólio pessoal em uma página única: fundo navy chapado, hero em formato de pôster
-(a palavra INTERFACE vira DADO enquanto a rolagem fica presa no hero) e detalhes
+(a palavra INTERFACE vira DADO em um ciclo automático de três segundos e a hero se
+dissolve em glitch ao rolar) e detalhes
 inspirados nos menus de Final Fantasy (seleção por inversão, losangos, barra de abas).
 
 ## Stack

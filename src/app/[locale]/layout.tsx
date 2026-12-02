@@ -7,6 +7,7 @@ import { Geist, Geist_Mono } from 'next/font/google';
 import { routing } from '@/i18n/routing';
 import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
+import ScrollReveal from '@/components/ScrollReveal';
 import { siteUrl, SITE_NAME, author, personJsonLd } from '@/data/site';
 import '../globals.css';
 
@@ -96,6 +97,7 @@ export default async function LocaleLayout({
           <SiteHeader />
           <main>{children}</main>
           <SiteFooter />
+          <ScrollReveal />
         </NextIntlClientProvider>
         <Analytics />
       </body>
